@@ -14,7 +14,7 @@ In the command line, use
 
 `./run.sh`
 
-the django server with KEEP will be running. Don't close the terminal till you want to stop the server.
+The django server with KEEP will be running. Don't close the terminal till you want to stop the server.
 
 
 
