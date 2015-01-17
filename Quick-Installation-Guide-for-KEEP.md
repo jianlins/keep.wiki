@@ -1,4 +1,3 @@
-#Installation:
 ##Ubuntu install Short cut:
 Create a file “installkeep.sh” under installation directory
 Add following code into the file
