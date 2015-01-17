@@ -152,6 +152,7 @@ Replace the following:
 `}`
 
 with: 
+
 `DATABASES = {`
     `'default': {`
         `'ENGINE': 'django.db.backends.mysql', `
